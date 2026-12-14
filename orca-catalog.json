@@ -3,5 +3,38 @@
   "catalogVersion": 2,
   "name": "Nod",
   "owner": "usenod",
-  "plugins": []
+  "plugins": [
+    {
+      "id": "usenod.nod-connect",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/usenod/nod.git",
+        "ref": "main"
+      },
+      "description": "앱(Nod)에 이미 있는 프로젝트에 이 창의 GitHub 저장소와 보드를 붙이고 연결 설정 일감 하나를 만듭니다.",
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "a20e828cbcc6addef661afd2d70a6864a1645fd0",
+          "contentHash": "edd4f5b137f6f5111a11697f2a4d9cabd4fb76c6e214a045b4b35099825d836c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Nod 연결",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "이 프로젝트 연결"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "automation:read",
+            "storage:own"
+          ],
+          "repository": "https://github.com/usenod/nod",
+          "updatedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
 }
