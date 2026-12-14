@@ -1,0 +1,30 @@
+{
+  "manifestVersion": 2,
+  "id": "nod-connect",
+  "name": "Nod 연결",
+  "version": "0.2.0",
+  "description": "앱(Nod)에 이미 있는 프로젝트에 이 창의 GitHub 저장소와 보드를 붙이고 연결 설정 일감 하나를 만듭니다.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.259"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "connect",
+        "title": "이 프로젝트 연결",
+        "icon": "link",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  },
+  "capabilities": [
+    { "kind": "workspace:read" },
+    { "kind": "automation:read" },
+    { "kind": "storage:own" }
+  ]
+}
